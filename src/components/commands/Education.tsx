@@ -1,6 +1,5 @@
 import { EduIntro, EduList } from "../styles/Education.styled";
 import { Wrapper } from "../styles/Output.styled";
-
 const Education: React.FC = () => {
   return (
     <Wrapper data-testid="education">
@@ -14,20 +13,14 @@ const Education: React.FC = () => {
     </Wrapper>
   );
 };
-
 const eduBg = [
   {
-    title: "B.Sc (Hons) in Computing",
-    desc: "Edinburgh Napier University | 2018 ~ 2019",
+    title: "Vocational High School (SMK) - Software Engineering (RPL)",
+    desc: "SMKN 2 Subang | 2024 - Present",
   },
   {
-    title: "HND in Computing & System Development",
-    desc: "Info Myanmar University | 2016 - 2018",
-  },
-  {
-    title: "IELTS 6.5",
-    desc: "British Council Myanmar | 2017",
+    title: "Certificate of Graduation - Cloud Engineering",
+    desc: "Digital Skola | January 2026",
   },
 ];
-
 export default Education;
