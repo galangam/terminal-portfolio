@@ -7,7 +7,6 @@ import {
 } from "../styles/Help.styled";
 import { commands } from "../Terminal";
 import { generateTabs } from "../../utils/funcs";
-
 const Help: React.FC = () => {
   return (
     <HelpWrapper data-testid="help">
@@ -23,8 +22,20 @@ const Help: React.FC = () => {
         <div>Up Arrow {generateTabs(5)} =&gt; go back to previous command</div>
         <div>Ctrl + l {generateTabs(5)} =&gt; clear the terminal</div>
       </KeyContainer>
+      <KeyContainer>
+        <div>
+          This project's source code is based on{" "}
+          <a
+            href="https://github.com/satnaing/terminal-portfolio"
+            target="_blank"
+            rel="noreferrer"
+          >
+            this template
+          </a>
+          , customized by me.
+        </div>
+      </KeyContainer>
     </HelpWrapper>
   );
 };
-
 export default Help;
